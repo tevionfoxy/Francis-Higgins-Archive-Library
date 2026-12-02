@@ -12,35 +12,35 @@ e:"$Sreact.suspense"
 :HL["/_next/static/css/0f6a9a4d3914bb46.css","style"]
 0:{"P":null,"b":"library","p":"","c":["","2026-03-30-7a5083a2",""],"i":false,"f":[[["",{"children":[["slug","2026-03-30-7a5083a2","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0f6a9a4d3914bb46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"__variable_8adcd2 __variable_46451f","children":["$","body",null,{"className":"news min-h-[100dvh] antialiased","children":[["$","div",null,{"className":"ambient","aria-hidden":"true"}],["$","div",null,{"className":"news-noise","aria-hidden":"true"}],["$","div",null,{"className":"news-blob b2","aria-hidden":"true"}],["$","div",null,{"className":"news-blob b3","aria-hidden":"true"}],["$","div",null,{"className":"grid-overlay","aria-hidden":"true"}],["$","div",null,{"className":"relative z-10 flex min-h-[100dvh] flex-col","children":[["$","$L2",null,{}],["$","main",null,{"className":"flex flex-1 flex-col","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],["$","$L5",null,{}]]}]}]]}],{"children":[["slug","2026-03-30-7a5083a2","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
 11:I[7455,["870","static/chunks/870-79019f19be01d896.js","182","static/chunks/app/%5Bslug%5D/page-b0991de1d246817b.js"],"NewsStream"]
-12:T23b4,- Francis Higgins begins by struggling with audio doubling on his soundboard while reading viewer lyrics for "Man with the Pints in His Eyes" [S1][S2].
+12:T2382,- Francis Higgins begins by struggling with audio doubling on his soundboard while reading viewer lyrics for "Man with the Pints in His Eyes" [S1][S2].
 - He rambles about bird prices before ranking Resident Evil games, placing RE1 and RE2 at the top and criticizing RE5's overpowered Chris Redfield [S3][S5].
 - Higgins praises Salazar's personality in RE6 and expresses intrigue for the antagonist Xenu in Requiem due to the actor's nuanced delivery [S8][S9].
 - Connor Williams appears briefly to mock the stream's tone with a fake iced coffee campaign script before disappearing [S10].
-- The streamer discusses his failed attempt at gyro controls and jokes about an "Insanity mode speedrun" involving shoes on hands [S12].
+- Francis discusses his failed attempt at gyro controls and jokes about an "Insanity mode speedrun" involving shoes on hands [S12].
 - He admits his long intro was subterfuge to hide the fact that he would spend an hour talking about gibbons [S14].
 - Higgins lists potential monkey-themed games like Ancestors and Ape Escape, dismissing Monkey Ball as too cutesy despite its gyro controls [S15][S18].
 - He expresses a desire for a game with heavy moncular situations featuring many types of monkeys rather than a single protagonist [S19].
-- The streamer recalls his friend's excitement for Donkey Konga on GameCube and laments never playing it with the required bongos [S20].
+- Francis recalls his friend's excitement for Donkey Konga on GameCube and laments never playing it with the required bongos [S20].
 - Higgins considers using third-party USB drum pads to emulate the Donkey Kong Country peripheral on PC [S21].
 - He compares Super Mario Odyssey unfavorably to Death Stranding before returning to RE9 to mock its repetitive narration [S22][S23].
 - A viewer named Tim prompts a rapid-fire, nonsensical chant of "Timmy" variations which Higgins immediately apologizes for [S24].
-- The streamer reflects on the futility of setting up classic games like Hotline Miami on a hacked PS Vita only to never play them [S25].
+- Francis reflects on the futility of setting up classic games like Hotline Miami on a hacked PS Vita only to never play them [S25].
 - A tangent about the etymology of "gibbous" leads to a discussion of the Muslim siege of Vienna and croissants [S28][S30].
 - Higgins declares his return to "pure fucking pace" gameplay, boasting he is ready for RE9's challenges while others fail [S32].
 - He rambles about Rubberman and Shaquille O'Neal before tangentially discussing Star Wars plot holes [S33].
 - Higgins crafts in-game steroids from bottles and sarcastically thanks a viewer for a donation labeled as a "heart attack" [S34].
 - He adjusts his camera sensitivity, referring to the axis controls as the "axis of evil," and mocks the game's encouragement after failure [S35].
-- The streamer analyzes an enemy's biology, questioning how it digests food with exposed organs and no skin protection [S36].
+- Francis analyzes an enemy's biology, questioning how it digests food with exposed organs and no skin protection [S36].
 - Higgins boasts about off-stream practice allowing fast turns and bullet conservation, dismissing chat advice to "watch your ass" [S38].
 - He identifies linguistic aggression in Greek alphabet symbols before debating stealth versus combat tactics with the chat [S40][S41].
 - Higgins attempts to use acid on an enemy but claims it failed, then celebrates landing crotch shots while referencing "Deep Throat" [S43].
 - He tries throwing a petrol bomb at a survivor, joking that the character is hard to please and sending a "present from Deep Throat" [S44].
-- The streamer speculates on evolutionary reasons for characters covering their faces when scared, dismissing it as neurosis [S45].
+- Francis speculates on evolutionary reasons for characters covering their faces when scared, dismissing it as neurosis [S45].
 - Higgins argues with chat about game logic regarding escaped pods versus waking figures before admitting the viewer was right [S47].
 - He expresses nostalgia for being an ape swinging through trees, contrasting it with his current stressful life [S48].
 - Higgins launches into a fake promotional pitch for a "jacked up potassium induced name-changing ceremony" with a banana buffet [S49].
 - He mocks game logic regarding unlocking doors and complains about the absurdity of signing ledgers to buy methylated spirits in real life [S50].
-- The streamer reads an ARC bioweapon file, noting the exorbitant cost of selling liquor and joking about getting "greasy little mitts" on it [S51].
+- Francis reads an ARC bioweapon file, noting the exorbitant cost of selling liquor and joking about getting "greasy little mitts" on it [S51].
 - Higgins engages in a meta-discussion about passing the point of no return for save codes while pretending to ignore spoilers [S53].
 - He expresses frustration that Modern Mode does not auto-save, forcing him to replay sections after dying to stink gibbons [S55].
 - A failed stealth takedown of a Licker leads to chaos as Higgins worries about rousing the "hounds of hell" [S56].
@@ -51,7 +51,7 @@ e:"$Sreact.suspense"
 - He navigates RE9 while debating crafting acid from blood bags or bullets and mocking an enemy resembling a PlayStation controller [S65].
 - Higgins uses an empty bottle for a diversion to sneak past enemies, expressing satisfaction with his stealth tactics [S66].
 - He struggles to find an orb slot while joking about doing a twenty-hour speed run and questioning item collection effects [S67].
-- The streamer pauses to discuss webcam issues and makes an impromptu joke about "custard cream" tea before spotting a crimson orb [S68].
+- Francis pauses to discuss webcam issues and makes an impromptu joke about "custard cream" tea before spotting a crimson orb [S68].
 - Higgins rants about the economy and his age, comparing himself to a fly minister while adjusting his camera crop [S69].
 - He examines discs on Lord Spencer and Ashcroft, speculating wildly on their identities and noting the "scent" of the discs [S70].
 - A cutscene with Leon in a room full of waste sacks prompts jokes about dumping Blu-ray backups on a PS5 [S71].
@@ -61,13 +61,13 @@ e:"$Sreact.suspense"
 - He unlocks DLC character Stuart Chafei but struggles with crafting mechanics, confused why he cannot buy scrap metals [S75].
 - Higgins jokes about Leon's birthday and plans to lure enemies using calor gas, preparing for a fight by saying "shot to the arse" [S76].
 - He treats a Lady in Red enemy like a Housewife of the Year contestant before shooting her in the leg with his handgun [S77].
-- The streamer complains that stealth is a drag and compares RE9 mechanics to Metal Gear, refusing stealth in favor of machine guns [S78].
+- Francis complains that stealth is a drag and compares RE9 mechanics to Metal Gear, refusing stealth in favor of machine guns [S78].
 - Higgins declares there is "no stealth discrimination" and offers to dance the tango or cha-cha for enemies as "Johnny Slick" [S79].
 - He claims Japanese players fear him and operates only in "kill" or "chill" modes, dismissing parrying as being for "spacers" [S81].
 - Adopting the persona of "John Jones," Higgins announces a planned name change via deed poll before engaging enemies instead [S83].
 - He speculates that antagonist Xenu should survive to become a new villain in Argentina, comparing his appearance to RE4 characters [S84].
 - Higgins struggles with combat mechanics, complaining that pressing the right analog stick accidentally crouches him during battles [S86].
-- The streamer encounters corrupted memory files and "spinning gibbous" enemies, treating glitched text as part of the lore [S87].
+- Francis encounters corrupted memory files and "spinning gibbous" enemies, treating glitched text as part of the lore [S87].
 - He examines a luxurious room with taxidermy deer heads, joking that the wheelchair-bound character uses nitrous oxide to go fast [S91].
 - Higgins releases Elpis against instructions only to realize Spencer revealed it is an antiviral cure, not a weapon [S93].
 - He thanks viewers by comparing their slickness to Xenu’s hair and mockingly addresses the defeated villain as "Albert Einstein-esker" [S94].
@@ -75,7 +75,7 @@ e:"$Sreact.suspense"
 - He prepares for the final phase by jokingly referring to the target as a "pulsating globule of shit" and planning to switch weapons [S96].
 - Higgins reads through the extensive end credits, listing developers from Japan, China, Spain, Germany, and Brazil [S99].
 - He humorously misinterprets names like calling a developer "Memento Mori himself" before thanking viewers for tips [S98].
-- The streamer complains that the ending song ruins the atmosphere, comparing it unfavorably to Metal Gear Solid: Snake Eater [S99].
+- Francis complains that the ending song ruins the atmosphere, comparing it unfavorably to Metal Gear Solid: Snake Eater [S99].
 - Higgins speculates on plot points regarding Sherry Bobbins and Grace's survival while noting Milky might have lived [S103].
 - He celebrates his speedrun completion time of 21 hours and 21 minutes, claiming he deserves awards for his "unadulterated speed" [S104].
 - Higgins boasts that while others are scared, he only smells the "sweet, sweet smell of success" after saving everyone [S105].

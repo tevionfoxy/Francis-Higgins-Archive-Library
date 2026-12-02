@@ -12,37 +12,37 @@ e:"$Sreact.suspense"
 :HL["/_next/static/css/0f6a9a4d3914bb46.css","style"]
 0:{"P":null,"b":"library","p":"","c":["","2025-10-22-01ab89bf",""],"i":false,"f":[[["",{"children":[["slug","2025-10-22-01ab89bf","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0f6a9a4d3914bb46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"__variable_8adcd2 __variable_46451f","children":["$","body",null,{"className":"news min-h-[100dvh] antialiased","children":[["$","div",null,{"className":"ambient","aria-hidden":"true"}],["$","div",null,{"className":"news-noise","aria-hidden":"true"}],["$","div",null,{"className":"news-blob b2","aria-hidden":"true"}],["$","div",null,{"className":"news-blob b3","aria-hidden":"true"}],["$","div",null,{"className":"grid-overlay","aria-hidden":"true"}],["$","div",null,{"className":"relative z-10 flex min-h-[100dvh] flex-col","children":[["$","$L2",null,{}],["$","main",null,{"className":"flex flex-1 flex-col","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],["$","$L5",null,{}]]}]}]]}],{"children":[["slug","2025-10-22-01ab89bf","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
 11:I[7455,["870","static/chunks/870-79019f19be01d896.js","182","static/chunks/app/%5Bslug%5D/page-b0991de1d246817b.js"],"NewsStream"]
-12:Tf35,- Tommy Shlug recounts killing a fox for steak and looting gear from a dead player to reach a military base [S1, S2].
+12:Tf0b,- Tommy Shlug recounts killing a fox for steak and looting gear from a dead player to reach a military base [S1, S2].
 - He describes ambushing two men drinking water, killing one while the other fled with loot [S3].
 - Shlug expresses relief at killing someone without guilt because he had valuable gear to protect [S4].
 - He debates keeping a single-shot rifle for its kill potential over a magazine-fed weapon [S5].
-- The streamer admits initially misunderstanding mechanics, thinking he needed canned beans instead of foraging [S6].
+- Tommy admits initially misunderstanding mechanics, thinking he needed canned beans instead of foraging [S6].
 - Shlug searches for duct tape to fix a pot but finds epoxy instead, which he claims works for repairs [S7, S17].
 - He cooks various meats like rabbit and crab, noting the need to cool them down to avoid sickness [S18].
 - A past death from eating raw chicken highlights the harsh survival mechanics of the game [S19].
 - Shlug gets lost near a funfair not marked on his map, humorously correcting himself about the sun setting in the east [S15, S21].
 - He struggles with crafting a ghillie headdress and encounters a zombie whose arms poke through a door [S22, S23].
-- The streamer kills a zombie with a knife to save ammo and wonders if his pistol matches the bullets he has [S24, S25].
+- Tommy kills a zombie with a knife to save ammo and wonders if his pistol matches the bullets he has [S24, S25].
 - Confusion over his location leads him to realize he is near Livonia instead of the intended airfield [S27].
 - Shlug jokes about eating wolves and mistakes a stump for a zombie named "Stumpy Jack" before heading south [S29].
 - Rain forces him to seek shelter, using matches stored in a teddy bear to keep them dry while starting a fire [S31].
 - He asks chat if he should strip to dry by the fire but gets too hot and patches his raincoat with a sewing kit [S32].
 - Shlug organizes grenades into a ballistic vest, thanking viewer Joey the Lips for the gear [S33].
 - He discovers bullets stored inside a cooking pot, alarmed that he could have detonated them on a stove [S34].
-- The streamer questions if water boiled in the damaged pot is safe and decides to drink directly from it [S35].
+- Tommy questions if water boiled in the damaged pot is safe and decides to drink directly from it [S35].
 - Shlug suspects his ballistic vest is causing overheating as he navigates the map [S36].
 - He checks the overlay and is surprised to find seventeen other players in the seemingly empty server [S38].
-- The streamer tries to kill a chicken but loses track of it after being distracted by zombies [S41].
+- Tommy tries to kill a chicken but loses track of it after being distracted by zombies [S41].
 - Shlug crafts a fishing rod with help from chat member Ricky Roma and digs up an earthworm named "Earthworm Jim" [S45, S51].
 - He catches a carp but realizes he has no hook left, leading to confusion about casting the line [S53].
 - After catching a second carp, Shlug struggles to fit both fish in his backpack and jokes about dumping items [S55].
 - He attempts to cook fish in a pub fireplace but improvises by gutting them and using paper for kindling [S60].
 - Shlug burns the first batch of fish before declaring "Tommy's Smokehouse" open after cooking the second batch [S61].
 - He loses track of his pot during zombie attacks and panics about the fire going out before finding it again [S63].
-- The streamer blames "Rob Zombie" for chaos caused by a gas stove attachment preventing him from filling the pot [S62].
+- Tommy blames "Rob Zombie" for chaos caused by a gas stove attachment preventing him from filling the pot [S62].
 - Shlug hears noises in the distance but concludes it might be wind since he hasn't eaten tuna recently [S64].
 - He debates carrying a gun holster versus a bumbag and dumps the holster because it won't fit over his vest [S65].
-- The streamer worries about putting a hot pot in his pocket and fears burning himself or server issues [S66].
+- Tommy worries about putting a hot pot in his pocket and fears burning himself or server issues [S66].
 - Shlug tries to locate a well at "Lawenda" but finds none, noting it is getting dark [S67].
 - After confirming the water is safe, he eats the fish and leaves the pot in a safe spot for future use [S67].
 - He thanks viewers like Pat Kenny and declares the segment "survival of the fittest out in the forest" complete [S67].

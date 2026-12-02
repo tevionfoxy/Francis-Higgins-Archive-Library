@@ -12,7 +12,7 @@ e:"$Sreact.suspense"
 :HL["/_next/static/css/0f6a9a4d3914bb46.css","style"]
 0:{"P":null,"b":"library","p":"","c":["","2025-01-03-bdc6371b",""],"i":false,"f":[[["",{"children":[["slug","2025-01-03-bdc6371b","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0f6a9a4d3914bb46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"__variable_8adcd2 __variable_46451f","children":["$","body",null,{"className":"news min-h-[100dvh] antialiased","children":[["$","div",null,{"className":"ambient","aria-hidden":"true"}],["$","div",null,{"className":"news-noise","aria-hidden":"true"}],["$","div",null,{"className":"news-blob b2","aria-hidden":"true"}],["$","div",null,{"className":"news-blob b3","aria-hidden":"true"}],["$","div",null,{"className":"grid-overlay","aria-hidden":"true"}],["$","div",null,{"className":"relative z-10 flex min-h-[100dvh] flex-col","children":[["$","$L2",null,{}],["$","main",null,{"className":"flex flex-1 flex-col","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],["$","$L5",null,{}]]}]}]]}],{"children":[["slug","2025-01-03-bdc6371b","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
 11:I[7455,["870","static/chunks/870-79019f19be01d896.js","182","static/chunks/app/%5Bslug%5D/page-b0991de1d246817b.js"],"NewsStream"]
-12:T2aba,- Francis Higgins opens the stream with a conspiracy-theorist chant before thanking Kevin Beijing for a tip that enables him to start a Viper stream [S1][S2].
+12:T2aa1,- Francis Higgins opens the stream with a conspiracy-theorist chant before thanking Kevin Beijing for a tip that enables him to start a Viper stream [S1][S2].
 - Tommy Shlug displays a Christmas gift from Francis, a repurposed bag turned into a "Super Beef Nuts Gold" poster featuring a cow [S4].
 - Higgins demands reciprocation for his gift while sarcastically noting that his own present is still on its way despite it being January 3rd [S5].
 - He insists the beef nuts poster is "the light of my life" and refuses to take down the Christmas tree until the sixth [S6].
@@ -30,7 +30,7 @@ e:"$Sreact.suspense"
 - After killing an enemy, Higgins mimics its crawling movement to demonstrate the upper body strength required for the grotesque creature [S27].
 - He shares trivia about Trevor Francis saying "But it's my birthday" when sacked by Crystal Palace, linking it to the in-game celebration [S28].
 - Higgins expresses frustration at the game's confusing layout, specifically noting a day room with zero doors and pulsating blood behind glass [S30].
-- The streamer gets locked in a room while fighting enemies, panicking about his health before noticing a mirror [S31].
+- Francis gets locked in a room while fighting enemies, panicking about his health before noticing a mirror [S31].
 - Francis plays Cruelty Squad while complaining about the graphics and mechanics, specifically noting a character covered in worms and blood [S33].
 - He pauses to discuss the music, incorrectly attributing it to PJ Harvey before realizing he lost the audio track [S34].
 - Higgins attempts to play a Tom Cruise interview clip titled "Tom Cruise Freak Out" to boost his mood [S35].
@@ -44,15 +44,15 @@ e:"$Sreact.suspense"
 - Higgins points out the triangular composition of Cruise's legs in the photo, joking about an "Illuminati vibe" [S46].
 - He concludes by suggesting Cruise is trying to stay relevant for a younger audience by publicly discussing his relationship with Katie Holmes [S48].
 - Francis analyzes Tom Cruise’s body language, noting his defensive posture of crossing arms over his crotch as a primal move [S49].
-- The streamer mocks the interviewer Matt Lauer for asking about Scientology, claiming he receives targeted ads for the organization [S50].
+- Francis mocks the interviewer Matt Lauer for asking about Scientology, claiming he receives targeted ads for the organization [S50].
 - Higgins ridicules Cruise’s claim that psychiatry is a pseudoscience, attacking his stance on antidepressants and Ritalin [S52].
 - He reads a viewer tip arguing for chemical imbalances in PTSD, dismissing the commenter as likely being on drugs or a psychopath [S57].
 - Higgins mocks Cruise’s rebuttal about the lack of blood tests for medication dosages, comparing his speech to someone who did "homework" [S58].
-- The streamer describes Cruise’s tongue flicks as a developed "tongue whip maneuver" originating from the "crypts of the Scientological stronghold" [S59].
+- Francis describes Cruise’s tongue flicks as a developed "tongue whip maneuver" originating from the "crypts of the Scientological stronghold" [S59].
 - Higgins points out the sarcasm in Cruise’s demeanor when he shifts from an aggressive stance to an open, sarcastic tone [S60].
 - The host thanks viewers for tips related to "Ritalin Cruz" and jokes about Cruise’s lines sounding sleazy [S61].
 - Higgins criticizes Cruise’s advice to "do your own research" as potentially dangerous, calling him "Cruisemeister general" in a mocking tone [S62].
-- The streamer plays a bizarre video of Cruise with the Mission Impossible theme music looping for ten minutes, noting it is an insane trip [S63].
+- Francis plays a bizarre video of Cruise with the Mission Impossible theme music looping for ten minutes, noting it is an insane trip [S63].
 - Francis analyzes a leaked video of Tom Cruise discussing Scientology, mocking the actor's rambling speech and claiming it was never meant to be released [S66].
 - He jokes that the video has gained sixteen million views and imagines how upset Tom Cruise would have been if he knew it was being watched [S67].
 - Higgins compares the experience of watching Cruise to David Lynch trying to explain transcendental meditation, highlighting the absurdity [S67].
@@ -67,7 +67,7 @@ e:"$Sreact.suspense"
 - He celebrates a viewer's twenty-fourth birthday while noting the character Vincent resembles someone from the game Shadow of Memories [S81].
 - Higgins recounts a documentary about Hideo Kojima struggling to finish Metal Gear Solid 4 due to time constraints, calling the result bizarre but classic [S82].
 - He engages in combat with enemies, conserving ammunition and saving his state before realizing he should have run into the elevator instead [S83].
-- The streamer describes Konami's development chaos regarding dialogue recording and expresses relief at avoiding a "mirror room" trap [S84].
+- Francis describes Konami's development chaos regarding dialogue recording and expresses relief at avoiding a "mirror room" trap [S84].
 - Higgins pauses to relieve himself, returning to find the game controller vibrating intensely from reloading save states [S85].
 - He turns off vibration settings, thanks viewers for tips including one from Tommy, and drinks kombucha to revitalize his campaign [S86].
 - He recalls quitting the game in 2007 because it was too much, now dubbing a grotesque room design a "sickener" [S87].

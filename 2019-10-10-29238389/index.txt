@@ -12,19 +12,19 @@ e:"$Sreact.suspense"
 :HL["/_next/static/css/0f6a9a4d3914bb46.css","style"]
 0:{"P":null,"b":"library","p":"","c":["","2019-10-10-29238389",""],"i":false,"f":[[["",{"children":[["slug","2019-10-10-29238389","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0f6a9a4d3914bb46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"__variable_8adcd2 __variable_46451f","children":["$","body",null,{"className":"news min-h-[100dvh] antialiased","children":[["$","div",null,{"className":"ambient","aria-hidden":"true"}],["$","div",null,{"className":"news-noise","aria-hidden":"true"}],["$","div",null,{"className":"news-blob b2","aria-hidden":"true"}],["$","div",null,{"className":"news-blob b3","aria-hidden":"true"}],["$","div",null,{"className":"grid-overlay","aria-hidden":"true"}],["$","div",null,{"className":"relative z-10 flex min-h-[100dvh] flex-col","children":[["$","$L2",null,{}],["$","main",null,{"className":"flex flex-1 flex-col","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],["$","$L5",null,{}]]}]}]]}],{"children":[["slug","2019-10-10-29238389","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
 11:I[7455,["870","static/chunks/870-79019f19be01d896.js","182","static/chunks/app/%5Bslug%5D/page-b0991de1d246817b.js"],"NewsStream"]
-12:T1535,- Francis Higgins opens the stream by joking about releasing a Komodo dragon before apologizing for the dark humor [S1].
+12:T1521,- Francis Higgins opens the stream by joking about releasing a Komodo dragon before apologizing for the dark humor [S1].
 - He mocks an in-game memo from Hunk by pretending to be a father checking if his room is clean [S4].
 - A tangent about lobsters not feeling pain leads into a story about protesting climate change on a plane [S5].
 - Higgins calls the protester "Regretta Thunberg" and suggests they are just going through a phase [S6].
 - He gets distracted by a plaque in the game, accusing chat of leading the witness regarding its location [S8].
-- The streamer accidentally reveals his Wi-Fi password while solving a puzzle before stopping for a moment of meditation [S9].
+- Francis accidentally reveals his Wi-Fi password while solving a puzzle before stopping for a moment of meditation [S9].
 - Higgins claims to be playing as a speedrunner and asserts that casual gamers lack his skill and determination [S10].
 - He explains there is no on-screen timer because he is confident he will win the run [S13].
 - After reading Brexit news, he abruptly switches focus to zombie sound effects in the game [S14].
 - He makes a farting noise that sounds like a cat and tells viewers to stay safe from spooks for Halloween [S15].
 - Higgins thanks a donor by calling him a legend while mocking others for allegedly anatomizing their mothers [S18].
 - He threatens user Delith with a spinning poker chip that will turn their face into goosebumps [S19].
-- The streamer modifies his M93R pistol to fire three bullets in succession after finding a stock box [S20].
+- Francis modifies his M93R pistol to fire three bullets in succession after finding a stock box [S20].
 - He expresses genuine disgust at a crematorium area before being startled by a twitching body bag [S21].
 - A zombie kicking its head like a football triggers a detailed fake commentary of a Chelsea vs. Southampton match [S22].
 - The sports broadcast transitions into a satirical tutorial on how to fly over a cliff using a drone [S23].
@@ -37,7 +37,7 @@ e:"$Sreact.suspense"
 - Higgins thanks Julian Assange for a donation and wishes him well regarding his legal troubles [S31].
 - He plays audio of Assange being ejected from an embassy while mocking his claims about women [S32].
 - A dramatic monologue demands Assange make a sandwich filled with WikiLeaks documents to reveal helicopter attacks [S33].
-- The streamer describes eating the information-filled sandwich which tastes like killing civilians and contains FBI plans [S34].
+- Francis describes eating the information-filled sandwich which tastes like killing civilians and contains FBI plans [S34].
 - He claims to have been "Brexited five times" while expressing an infatuation with Brexit [S35].
 - Higgins discusses the technical specs of his 60-gigabyte fat PS3, noting its USB slots and hard drive capacity [S36].
 - He explains ripping game discs because his PS3 stopped playing Blu-rays due to a common hardware fault [S37].
@@ -55,7 +55,7 @@ e:"$Sreact.suspense"
 - He provides a Wi-Fi password including the word "YAR FUCKT" before admitting he is stuck and needs a red jewel [S50].
 - Higgins complains that his friend Aaron has flooded away, leaving him to struggle with a puzzle involving swapping items [S51].
 - He attempts to evade an enemy by running back and forth, noting he has no ammo in this speed run [S52].
-- The streamer repeatedly asks chat if they are in the portrait room, frustrated by claims of a non-existent vase [S53].
+- Francis repeatedly asks chat if they are in the portrait room, frustrated by claims of a non-existent vase [S53].
 - Higgins accuses chat of taunting him with fake items like the earth and wear vase while searching for a key [S54].
 - He becomes agitated believing chat is sending him on a wild goose chase for non-existent objects [S56].
 - Higgins blames specific viewers for lying about puzzle solutions, claiming they have made an asshole out of him [S61].
