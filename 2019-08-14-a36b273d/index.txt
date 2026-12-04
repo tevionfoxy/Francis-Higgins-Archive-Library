@@ -22,7 +22,7 @@ e:"$Sreact.suspense"
 - Higgins questions why Renaissance painters depicted cherubs playing harps and shooting them in the sky, wondering what symbolic bearing they had on love and desire [S14].
 - He reacts to a cryptocurrency donation by pretending not to understand Ethereum, claiming he only knows how to use traditional coins at SuperValu [S15].
 - Higgins launches into a rambling monologue about future currency, joking that people will barter with pictures of deer and fish or use a "mind app" to transfer money by staring at each other's faces [S17].
-- He mocks Connor Williams' credibility regarding cryptocurrency, dismissing claims about "Hobbscoin" and mocking Williams' alleged past as a Mercedes salesman [S18].
+- He mocks Conor Williams' credibility regarding cryptocurrency, dismissing claims about "Hobbscoin" and mocking Williams' alleged past as a Mercedes salesman [S18].
 - Higgins reads a viewer comment claiming to hold a huge pile of Bitcoin, then sarcastically offers to be the foreman while the viewer builds a house out of it [S19].
 - He delivers a comedic deconstruction of the Noah's Ark story, pointing out the impossibility of dinosaurs like T-Rexes and Triceratops being on the boat [S23].
 - Higgins complains about game mechanics, specifically why his character Ashley refuses to pick up shotgun shells while he is forced to manage inventory manually [S26].

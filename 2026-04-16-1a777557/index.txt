@@ -15,7 +15,7 @@ e:"$Sreact.suspense"
 12:Td04,- Francis Higgins analyzes a Permanent TSB bank advertisement, mocking the choreography while admitting the production quality is impressive [S2].
 - He sarcastically interprets the ad's message as encouraging viewers to take on massive debt under the guise of lifestyle improvement [S5].
 - Higgins critiques the technical aspects of the commercial, pointing out a moonwalk move that wasn't fully rotated and questioning how a character stops so abruptly while rollerblading [S9].
-- He engages in a meta-discussion about time perception with viewer Connor, joking that his "twenty minutes" actually lasted an hour and ten [S10].
+- He engages in a meta-discussion about time perception with viewer Conor, joking that his "twenty minutes" actually lasted an hour and ten [S10].
 - Francis shifts to playing Silent Hill 2, adopting the persona of a landlord who owns flats in the town and is trying to collect rent despite the horror setting [S11].
 - Higgins complains about game mechanics, specifically the fog density and the intrusive item indicator that spins around, which he finds takes the shine out of the atmosphere [S14].
 - He expresses frustration with the low health vignette but admits he relies on it to know when his character is flagging, before deciding to turn off other visual effects [S15].

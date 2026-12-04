@@ -22,7 +22,7 @@ e:"$Sreact.suspense"
 - Higgins discovers a "Hemolytic Injector" item that can instantly take out enemies, but he is unsure whether to use it on a doctor or save it for later [S9].
 - He defiantly declares he will "flounder" through the game his own way rather than following chat advice, rejecting the "Resident Sneakle" approach [S11].
 - Higgins mocks the game's crafting system, comparing its interface to Windows 95 and complaining about needing "purple yolks" to unlock new items [S15].
-- Francis Higgins jokingly claims he wrote a new song called "Gran Turismo" with the lyrics "I love you and I need you so," mocking the idea of Connor Williams appearing in his stream [S17].
+- Francis Higgins jokingly claims he wrote a new song called "Gran Turismo" with the lyrics "I love you and I need you so," mocking the idea of Conor Williams appearing in his stream [S17].
 - He complains that most game developers do not lock their games at 60 frames per second, citing *The Last Guardian* as an example of janky performance [S17].
 - Higgins discusses hip hop culture and mentions he will be doing an "each way lucky sixty-three" bet for his uncle during the Cheltenham festival [S18].
 - He imagines a scene of debauchery at the Galway Festival with drunk lads playing homemade roulette, comparing the atmosphere to Caligula [S19].

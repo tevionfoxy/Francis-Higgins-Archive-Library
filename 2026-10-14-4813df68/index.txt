@@ -19,7 +19,7 @@ e:"$Sreact.suspense"
 - Francis Higgins engages in a dramatic, profane monologue accusing Pat of hiring a non-negotiable firm to investigate him, referencing a whistleblower and tribunal [S6].
 - The hosts discuss game lore, with Tommy noting that a text file was just world-building rather than a key puzzle clue [S7].
 - Francis struggles with a pipe-connecting puzzle, complaining about terrible UI design and input locking while trying to use the controller key [S12].
-- Connor Williams briefly joins to comment on the lighting and help visualize the pipe connections before handing control back [S13].
+- Conor Williams briefly joins to comment on the lighting and help visualize the pipe connections before handing control back [S13].
 - Francis attempts to ignite a gas line by shouting "Flow test" and "Ignite," then loads a flare pistol and shotgun for combat [S14].
 - Francis updates chat about his dog Kai needing surgery, joking about the indignity of wearing a cone before expressing fear of dark tunnel puzzles [S16].
 - Tommy Shlug creates a fictional movie franchise called "Sewerman" and its sequel "Sewerat," joking about the rapid announcement of the second film before the first has even been released [S17].
