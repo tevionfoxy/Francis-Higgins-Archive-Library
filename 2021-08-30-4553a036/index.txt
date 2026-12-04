@@ -14,7 +14,7 @@ e:"$Sreact.suspense"
 11:I[7455,["870","static/chunks/870-79019f19be01d896.js","182","static/chunks/app/%5Bslug%5D/page-b0991de1d246817b.js"],"NewsStream"]
 12:Tca2,- Francis Higgins launches an improvised rap battle against viewer Harry Leonard, claiming to have found a "dime piece" on the pavement and threatening him with nine bars [S1][S2].
 - He mocks Leonard as a "capsule chance machine" that dispenses people when money is inserted, then invents a dance called the "Leonard Roar" consisting of a "Meh!" noise [S3][S4].
-- Higgins pretends to speak for Connor Williams before fabricating news that Leonard is starting a record label called "Savlon Records" in response to the burns [S8][S11].
+- Higgins pretends to speak for Conor Williams before fabricating news that Leonard is starting a record label called "Savlon Records" in response to the burns [S8][S11].
 - He claims his rhymes are too "grimy and slippery" for major labels, asserting he only works with Brooklyn Lukey and has stolen everything from The Notorious B.I.G. [S16].
 - Higgins rants about Biggie Smalls, claiming the rapper stole everything from him while joking that Leonard rated his "reality" a seven out of ten [S17].
 - He adopts a creepy persona describing himself waiting for flies to land in his web so he can eat them and suck their blood before losing track of his monologue [S18].

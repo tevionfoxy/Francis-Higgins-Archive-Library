@@ -22,7 +22,7 @@ e:"$Sreact.suspense"
 - Higgins describes the casino as merely a "means to an end" for Steve Jobs, similar to living in Toyota apartments across from a factory where one works to pay for housing [S8].
 - He recounts helping a neighbor pull a tree off her husband's house to illustrate his own helpful nature, contrasting it with the tragedy of the events being discussed [S9].
 - Higgins offers to hold a funeral for Steve Jobs if it helps victims feel better, but criticizes the prolonged media attention as laboring under duress rather than offering genuine privacy [S10].
-- He jokes about a storm in Dublin affecting Connor Williams' commute and worries his own stream might go down due to power outages, referencing a previous incident [S12].
+- He jokes about a storm in Dublin affecting Conor Williams' commute and worries his own stream might go down due to power outages, referencing a previous incident [S12].
 - Higgins questions the FBI's handling of the situation, suggesting they are clueless and haven't provided family counselors, while speculating that Jobs lost four million dollars which triggered his actions [S13].
 - He compares playing Warzone to being an "Oliver Twist" begging for slop and gruel, criticizing the game's massive file size and repetitive nature as a nightmare [S15].
 - Higgins dismisses RedSec due to its destructible environments and fire effects looking rubbish, stating he prefers simpler gameplay without chaotic visuals [S16].

@@ -75,7 +75,7 @@ e:"$Sreact.suspense"
 - Higgins engages in a tangential conversation with a viewer named Tom about bread preferences, debating wheat versus white sliced pan and its health implications [S104].
 - He struggles with melee combat against hand-slicer enemies, noting the difficulty of timing his attacks while avoiding their slicing moves [S106].
 - Francis reads a chat message asking if he is wearing a Fife's Banana uniform, leading to a rambling joke about the banana factory and Ecuador [S107].
-- He pretends to consult with Connor Williams about a supposed contractual obligation to keep talking about bananas after a viewer named Mark Gray tipped him [S111].
+- He pretends to consult with Conor Williams about a supposed contractual obligation to keep talking about bananas after a viewer named Mark Gray tipped him [S111].
 - Francis concludes by jokingly claiming he got away with murder in the Alps before mentioning another viewer's lost wallet incident in Germany [S112].
 - Higgins complains about the puzzle design in Resident Evil 4 Remake before solving a book cabinet mechanism and thanking viewer Spag 5 for a tip [S113].
 - He launches into an exaggerated monologue praising bananas as a potassium-loaded superfood that gives slow-release energy, claiming he ate one recently to feel "full of beans" [S113] [S114].

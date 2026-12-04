@@ -21,7 +21,7 @@ e:"$Sreact.suspense"
 - A dramatic teleport failure introduces G-Man, causing Higgins to shout "You're fucked" in genuine surprise [S13].
 - After grabbing a crowbar, he jokes about a lad from Sligo and complains about the game's urgency [S14].
 - Higgins mocks viewer Ian Rondarin for putting feet on the train during the Schliego Express sequence [S18].
-- He feigns being trapped in a pipe and shot by Civil Protection, calling out Connor Williams for a similar situation [S23].
+- He feigns being trapped in a pipe and shot by Civil Protection, calling out Conor Williams for a similar situation [S23].
 - A fake tennis commentary for Ben Celebino vs. Nadal mixes in jokes about cured meat and Serena Williams' Airbnb [S31].
 - Higgins performs a self-composed rap as "Francis the Snake Command" claiming to be a lyrical assassin [S33].
 - He launches into a fake promotional pitch for Hobbs coin, only to have an in-game NPC reject him [S37].

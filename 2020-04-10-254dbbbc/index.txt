@@ -26,7 +26,7 @@ e:"$Sreact.suspense"
 - Higgins insists "not everything is grease" while simultaneously mocking Ireland's play as greasy, highlighting his contradictory commentary style [S20].
 - He discusses the etymology of "blitzkrieg" while simulating a 0-0 draw against Germany, mixing historical analysis with game frustration [S33].
 - Higgins fabricates a conspiracy theory about Colombian drug lords controlling coal supplies before claiming his mouth is full of porridge [S36][S37].
-- Connor Williams interrupts to clear the screen of porridge references and provides a mock score update for Bosnia versus Ukraine [S38].
+- Conor Williams interrupts to clear the screen of porridge references and provides a mock score update for Bosnia versus Ukraine [S38].
 - Higgins sings "Danny Boy" live when unable to find the Northern Irish anthem, describing it as an emotional tune before returning to commentary [S40][S41].
 - He accuses FIFA of corruption after Northern Ireland scores first, claiming the assister was offside despite the clear breakaway goal [S44].
 - Higgins describes Ireland's comeback with dramatic flair, claiming they have "awoken a sleeping dragon" and ignited a fire in their belly [S45].
@@ -56,7 +56,7 @@ e:"$Sreact.suspense"
 - He expresses frustration at conceding to Lewandowski in the semi-final, blaming Maguire for not being on the pitch earlier [S86].
 - Higgins sings a repetitive chant about Maguire coming off the bench, comparing him to a dancing chick who just got back today [S90].
 - He describes the intense second half where Ireland equalizes and wins in extra time, celebrating the "dogged" victory over Poland [S93].
-- Connor Williams interrupts again to sell a Mercedes E-Class with absurd claims about Elon Musk and Grimes having a baby on the moon [S94].
+- Conor Williams interrupts again to sell a Mercedes E-Class with absurd claims about Elon Musk and Grimes having a baby on the moon [S94].
 - Higgins sets up the final against France, listing stars like Mbappe and Pogba while preparing to start the match simulation [S95].
 - He narrates Maguire scoring the opening goal in the final with a knee slide, then reacts with exasperation as France attacks [S96].
 - Higgins provides high-energy commentary on the Ireland vs. France match, celebrating Shane Long's goal and praising defensive consolidation [S97].
