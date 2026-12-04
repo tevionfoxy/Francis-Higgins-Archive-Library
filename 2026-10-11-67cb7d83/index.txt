@@ -11,8 +11,8 @@ e:"$Sreact.suspense"
 10:I[3536,[],""]
 :HL["/_next/static/css/0f6a9a4d3914bb46.css","style"]
 0:{"P":null,"b":"library","p":"","c":["","2026-10-11-67cb7d83",""],"i":false,"f":[[["",{"children":[["slug","2026-10-11-67cb7d83","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0f6a9a4d3914bb46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"__variable_8adcd2 __variable_46451f","children":["$","body",null,{"className":"news min-h-[100dvh] antialiased","children":[["$","div",null,{"className":"ambient","aria-hidden":"true"}],["$","div",null,{"className":"news-noise","aria-hidden":"true"}],["$","div",null,{"className":"news-blob b2","aria-hidden":"true"}],["$","div",null,{"className":"news-blob b3","aria-hidden":"true"}],["$","div",null,{"className":"grid-overlay","aria-hidden":"true"}],["$","div",null,{"className":"relative z-10 flex min-h-[100dvh] flex-col","children":[["$","$L2",null,{}],["$","main",null,{"className":"flex flex-1 flex-col","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],["$","$L5",null,{}]]}]}]]}],{"children":[["slug","2026-10-11-67cb7d83","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:I[7455,["870","static/chunks/870-79019f19be01d896.js","182","static/chunks/app/%5Bslug%5D/page-b0991de1d246817b.js"],"NewsStream"]
-12:T2a21,- Francis Higgins opens the stream by singing a garbled "New York, New York" to set a lounge vibe for the Silent Hill Townfall finale [S1].
+11:I[7455,["870","static/chunks/870-79019f19be01d896.js","182","static/chunks/app/%5Bslug%5D/page-2cb5657af670a99f.js"],"NewsStream"]
+12:T2a1b,- Francis Higgins opens the stream by singing a garbled "New York, New York" to set a lounge vibe for the Silent Hill Townfall finale [S1].
 - He thanks viewers for tips while joking about wearing a suit to look professional for this final session [S2].
 - A sudden monster appearance shocks him into exclaiming "He's back again!" during a tense moment [S7].
 - He discusses another creator stealing his signature dark drone music intro, noting the original video has only three thousand views [S5].
@@ -26,7 +26,7 @@ e:"$Sreact.suspense"
 - He speculates wildly about industrial calculations on a whiteboard, inventing formulas for road roughness before realizing he is thinking like an engineer [S24].
 - While reading employee names, Higgins highlights "Patrick Willis" with a crude joke and spots a yellow generator while quoting Joni Mitchell [S26].
 - After solving a valve puzzle, he realizes he has been going in circles and declares he will speedrun the rest of the game [S28].
-- Connor Williams takes over to discuss the premature suit choice and identifies a drone character resembling footballers like John Hartson [S29].
+- Conor Williams takes over to discuss the premature suit choice and identifies a drone character resembling footballers like John Hartson [S29].
 - Higgins analyzes the drone's confidence as evil before reacting with exaggerated shock to a jump scare involving a nurse [S31].
 - He reads a corporate directory list, joking that the security department is at the bottom and mocking a dead character who "pissed himself" [S33].
 - Higgins delivers a mock-serious lecture to medical professionals about proper terminology for corpses while sitting on his toilet [S34].
@@ -34,11 +34,11 @@ e:"$Sreact.suspense"
 - He continues the bit by describing an impossible physical feat of spinning plates to explain adjusting his line setup [S36].
 - Higgins complains about a viewer asking for a shoutout to a puppy named Kai, arguing the dog likely doesn't know its name yet [S38].
 - He compares Silent Hill's story depth to Grand Theft Auto 6, claiming Rockstar spent 13 years without such narrative layers [S41].
-- Connor Williams impersonates a corporate executive instructing staff to frame layoffs as a "restructuring process" [S43].
+- Conor Williams impersonates a corporate executive instructing staff to frame layoffs as a "restructuring process" [S43].
 - Higgins debates working from home for a PA announcer job, questioning remote audio quality and joking about reimbursing lunch costs [S45].
 - He rants against corporate cost-cutting that forces employees to buy their own sandwiches, specifically complaining about leaking yogurt containers [S47].
-- Connor Williams reads a press notice forbidding staff from engaging with the press, sarcastically comparing unauthorized visits to McDonald's [S48].
-- Higgins adopts the persona of "Connor Williams" to deliver an aggressive monologue threatening staff with non-disclosure agreements [S49].
+- Conor Williams reads a press notice forbidding staff from engaging with the press, sarcastically comparing unauthorized visits to McDonald's [S48].
+- Higgins adopts the persona of "Conor Williams" to deliver an aggressive monologue threatening staff with non-disclosure agreements [S49].
 - He mocks viewer Tim Reedy for trying to get a job at Buzz Iris after 23 years, shouting "Get out of my busyrus!" [S50].
 - Higgins analyzes shotgun mechanics in the game, confirming that one trigger pull fires just one slug [S51].
 - He recounts a deep-seated fear of losing mobility triggered by the character Mr. Stewart in Resident Evil 7 [S52].
@@ -46,7 +46,7 @@ e:"$Sreact.suspense"
 - He speculates on the backstory of a corpse found in-game, imagining a father who died in an industrial accident leaving a newborn baby [S54].
 - Higgins jokes about the "disabled access card" item, wondering if it is for people with disabilities or simply a card that has not yet been enabled [S56].
 - He claims to be negotiating with the band The Waterboys to use their music for an ad campaign featuring Tommy Shlug [S57].
-- Higgins and Connor Williams discuss the history of playing cards, debating whether their designs are German or Teutonic [S61].
+- Higgins and Conor Williams discuss the history of playing cards, debating whether their designs are German or Teutonic [S61].
 - They compare the cost of early playing cards to tulip mania before pivoting to a cancelled movie project called "Shell to See" [S63].
 - Higgins references Gay Byrne singing and defends his own Chinese language skills against viewer criticism [S64].
 - He reads a chat message about Uyghurs and launches into a defensive rant, claiming he is "old school" with Mandarin Chinese [S65].
@@ -54,7 +54,7 @@ e:"$Sreact.suspense"
 - He expresses anxiety about his suit causing sweat, declaring he is "opening the kimono" on this concern before returning to the game [S67].
 - Higgins creates a fake official statement denying any connection to the Uyghur trademark comment, treating it as a legal liability [S68].
 - Francis struggles with locked doors and PR rooms, inventing phrases like "public retribution" while trying to find a key code [S70].
-- Connor Williams delivers a scripted corporate apology for a CEO's disaster, warning staff about their "bollocks chopped off on a chopping board" [S72].
+- Conor Williams delivers a scripted corporate apology for a CEO's disaster, warning staff about their "bollocks chopped off on a chopping board" [S72].
 - Higgins mocks this script by advising the engineer to buy a chopping board from Home Store before the inquiry arrives [S73].
 - He reads a message about an engineer named Shaw and jokes that Moriarty Tribunals should be sponsored by viewers [S74].
 - Higgins engages in a long, aggressive roleplay where he threatens viewer Pat with sandwiches stuffed into a 12-gauge shotgun barrel [S75].
